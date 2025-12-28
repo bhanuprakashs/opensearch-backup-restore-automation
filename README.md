@@ -15,7 +15,7 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
-git remote add origin https://github.com/bhanuprakashs/opensearch-backup-restore-automation.git
+git remote add origin https://github.com/bhanus5/opensearch-backup-restore-automation.git
 git branch -M main
 git push -uf origin main
 ```
@@ -39,3 +39,4 @@ This repository includes infrastructure creation inlcuding
 
 ### Terrafom Apply
 - run `terraform apply` review the results, when prompted type 'yes'. This will apply all the changes in infrstrcture. 
+ 
