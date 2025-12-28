@@ -1,0 +1,15 @@
+reseach_topic.txt
+APG Restoring OpenSearch Snapshots using Glue job.pdf
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Backup files (may contain sensitive data)
+*.backup
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db

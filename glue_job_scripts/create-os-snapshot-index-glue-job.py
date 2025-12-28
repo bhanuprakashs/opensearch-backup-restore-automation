@@ -1,0 +1,1 @@
+## function code to create snapshot to opensearch
